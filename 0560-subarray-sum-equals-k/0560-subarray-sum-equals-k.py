@@ -7,9 +7,9 @@ class Solution:
         cnt = {}
         cnt[0] = 1
         res = 0
-        for r in range(1, len(pre)):
-            preL = pre[r] - k
+        for i in range(1, len(pre)):
+            preL = pre[i] - k
             if preL in cnt: res += cnt[preL]
-            if pre[r] not in cnt: cnt[pre[r]] = 1
-            else: cnt[pre[r]] += 1
+            if pre[i] not in cnt: cnt[pre[i]] = 1
+            else: cnt[pre[i]] += 1
         return res
